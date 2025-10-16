@@ -21,7 +21,7 @@ export default function Index() {
     data: movies,
     loading: moviesLoading,
     error: moviesError,
-  } = useFetch(() => fetchPopularMovies({ query: '' }));
+  } = useFetch(() => fetchPopularMovies({ query: "" }));
 
   return (
     <View className="flex-1 bg-primary">
